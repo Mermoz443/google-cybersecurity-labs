@@ -51,4 +51,3 @@ head server_logs.txt
 ## 💡 Ce que j'ai retenu
 * La différence entre un **chemin absolu** (qui part de la racine `/`) et un **chemin relatif** (qui part du dossier où l'on se trouve).
 * L'utilité de `head` pour inspecter rapidement le début d'un fichier de log volumineux sans saturer le terminal.
-* 
