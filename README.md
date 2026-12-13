@@ -19,10 +19,8 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 | :--- | :--- | :--- | :--- |
 | **01** | Navigation et lecture de fichiers sous Linux | `pwd`, `cd`, `ls`, `cat`, `head`, chemins absolus/relatifs | [Voir la fiche](./01-linux-navigation-fichiers.md) |
 | **02** | Analyse de logs et filtrage avec `grep` | `grep`, piping (`\|`), recherche dans les logs système | [Voir la fiche](./02-linux-filtrage-grep.md) |
-
----
-
 | **03** | Gestion des répertoires et édition de fichiers | `mkdir`, `rmdir`, `mv`, `rm`, `touch`, `nano` | [Voir la fiche](./03-linux-gestion-fichiers.md) |
+| 04 | Gestion des autorisations de fichiers et répertoires | `ls -la`, `chmod`, droits (`r`, `w`, `x`), principe du moindre privilège | [Voir la fiche](lien-vers-ton-labo-04.md) |
 
 
 ## 🛠️ Compétences déjà mises en pratique
