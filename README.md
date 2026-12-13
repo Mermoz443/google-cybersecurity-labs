@@ -21,6 +21,8 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 | **02** | Analyse de logs et filtrage avec `grep` | `grep`, piping (`\|`), recherche dans les logs système | [Voir la fiche](./02-linux-filtrage-grep.md) |
 | **03** | Gestion des répertoires et édition de fichiers | `mkdir`, `rmdir`, `mv`, `rm`, `touch`, `nano` | [Voir la fiche](./03-linux-gestion-fichiers.md) |
 | 04 | Gestion des autorisations de fichiers et répertoires | `ls -la`, `chmod`, droits (`r`, `w`, `x`), principe du moindre privilège | [Voir la fiche](04-linux-gestion-autorisations.md) |
+| 05 | Gestion des utilisateurs et des groupes | `sudo`, `useradd`, `usermod`, `chown`, `userdel`, `groupdel` | [Voir la fiche](05-linux-gestion-utilisateurs.md) |
+
 
 
 
