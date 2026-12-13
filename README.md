@@ -22,6 +22,7 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 | **03** | Gestion des répertoires et édition de fichiers | `mkdir`, `rmdir`, `mv`, `rm`, `touch`, `nano` | [Voir la fiche](./03-linux-gestion-fichiers.md) |
 | 04 | Gestion des autorisations de fichiers et répertoires | `ls -la`, `chmod`, droits (`r`, `w`, `x`), principe du moindre privilège | [Voir la fiche](04-linux-gestion-autorisations.md) |
 | 05 | Gestion des utilisateurs et des groupes | `sudo`, `useradd`, `usermod`, `chown`, `userdel`, `groupdel` | [Voir la fiche](05-linux-gestion-utilisateurs.md) |
+| 06 | Obtenir de l'aide dans la ligne de commande | `man`, `whatis`, `apropos -a`, recherche de documentation | [Voir la fiche](06-linux-aide-ligne-commande.md) |
 
 
 
