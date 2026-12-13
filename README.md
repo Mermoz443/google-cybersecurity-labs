@@ -22,6 +22,9 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 
 ---
 
+| **03** | Gestion des répertoires et édition de fichiers | `mkdir`, `rmdir`, `mv`, `rm`, `touch`, `nano` | [Voir la fiche](./03-linux-gestion-fichiers.md) |
+
+
 ## 🛠️ Compétences déjà mises en pratique
 * **Linux :** navigation dans le système de fichiers et lecture de fichiers.
 * **Analyse de journaux :** filtrage de logs et recherche d'informations avec `grep` et le pipe (`|`).
