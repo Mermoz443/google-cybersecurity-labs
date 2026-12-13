@@ -25,14 +25,18 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 | 06 | Obtenir de l'aide dans la ligne de commande | `man`, `whatis`, `apropos -a`, recherche de documentation | [Voir la fiche](06-linux-aide-ligne-commande.md) |
 
 
-
-
 ## 🛠️ Compétences déjà mises en pratique
-* **Linux :** navigation dans le système de fichiers et lecture de fichiers.
+
+* **Linux (navigation et gestion) :** navigation dans le système de fichiers, lecture, création, déplacement et suppression de fichiers et répertoires (`ls`, `cd`, `cat`, `mkdir`, `cp`, `mv`, `rm`).
 * **Analyse de journaux :** filtrage de logs et recherche d'informations avec `grep` et le pipe (`|`).
+* **Contrôle d'accès et permissions :** gestion des autorisations sur les fichiers et répertoires (`chmod`, `chown`).
+* **Administration système :** création et gestion des comptes utilisateurs et des groupes (`useradd`, `usermod`, `userdel`, `groupadd`, `groupdel`).
+* **Autonomie en ligne de commande :** recherche de documentation et d'aide intégrée (`man`, `whatis`, `apropos -a`).
 
 ## 📚 Sujets prévus
-Au fil de mon avancement, j'ajouterai des laboratoires sur les permissions Linux, SQL, Python appliqué à la cybersécurité, l'analyse réseau et les outils SIEM.
+
+Au fil de mon avancement, j'ajouterai des laboratoires sur le langage SQL, Python appliqué à la cybersécurité, l'analyse réseau et les outils SIEM.
+
 
 ---
 
