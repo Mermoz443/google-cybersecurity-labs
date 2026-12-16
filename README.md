@@ -44,8 +44,11 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 
 
 • Extraction ciblée de colonnes ou d'une table complète avec SELECT et FROM.
+
 • Tri chronologique simple et multi-colonnes avec ORDER BY.
+
 • Recherche d'indicateurs de risque en sécurité : correctifs système anciens, pays inhabituels et horaires de connexion suspects.
+
 ## 📚 Sujets prévus
 
 Au fil de mon avancement, j'ajouterai des laboratoires sur le langage SQL, Python appliqué à la cybersécurité, l'analyse réseau et les outils SIEM.
