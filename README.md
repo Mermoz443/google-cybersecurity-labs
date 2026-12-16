@@ -41,7 +41,9 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 * **Contrôle d'accès et permissions :** gestion des autorisations sur les fichiers et répertoires (`chmod`, `chown`).
 * **Administration système :** création et gestion des comptes utilisateurs et des groupes (`useradd`, `usermod`, `userdel`, `groupadd`, `groupdel`).
 * **Autonomie en ligne de commande :** recherche de documentation et d'aide intégrée (`man`, `whatis`, `apropos -a`).
-
+• Extraction ciblée de colonnes ou d'une table complète avec SELECT et FROM.
+• Tri chronologique simple et multi-colonnes avec ORDER BY.
+• Recherche d'indicateurs de risque en sécurité : correctifs système anciens, pays inhabituels et horaires de connexion suspects.
 ## 📚 Sujets prévus
 
 Au fil de mon avancement, j'ajouterai des laboratoires sur le langage SQL, Python appliqué à la cybersécurité, l'analyse réseau et les outils SIEM.
