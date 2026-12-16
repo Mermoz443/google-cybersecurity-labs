@@ -25,6 +25,15 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 | 06 | Obtenir de l'aide dans la ligne de commande | `man`, `whatis`, `apropos -a`, recherche de documentation | [Voir la fiche](06-linux-aide-ligne-commande.md) |
 
 
+### 🗄️ Module : SQL
+
+| # | Laboratoire | Compétences clés | Compte-rendu |
+| :--- | :--- | :--- | :--- |
+| 07 | Effectuer des requêtes SQL de base | `SELECT`, `FROM`, `*`, `ORDER BY` (tri multi-colonnes) | [Voir la fiche](07-sql-requetes-de-base.md) |
+
+
+
+
 ## 🛠️ Compétences déjà mises en pratique
 
 * **Linux (navigation et gestion) :** navigation dans le système de fichiers, lecture, création, déplacement et suppression de fichiers et répertoires (`ls`, `cd`, `cat`, `mkdir`, `cp`, `mv`, `rm`).
