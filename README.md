@@ -31,6 +31,7 @@ Bienvenue sur mon dépôt de travaux pratiques ! Ce portfolio rassemble les comp
 | :--- | :--- | :--- | :--- |
 | 07 | Effectuer des requêtes SQL de base | `SELECT`, `FROM`, `*`, `ORDER BY` (tri multi-colonnes) | [Voir la fiche](07-sql-requetes-de-base.md) |
 [Fiche mémo SQL — Guide de référence (Tools of the Trade: Linux and SQL)](./fiche-memo-sql.md)
+[08 - Inventaire et classification des ressources d'un réseau domestique](./08-inventaire-classification-ressources.md) — Recensement des appareils connectés, évaluation des risques réseau et classification de la sensibilité des données.
 
 
 
